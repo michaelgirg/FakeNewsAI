@@ -1,0 +1,14 @@
+torch>=2.0.0
+transformers>=4.30.0
+datasets>=2.12.0
+pytorch-lightning>=2.0.0
+pandas>=1.5.0
+numpy>=1.24.0
+scikit-learn>=1.2.0
+shap>=0.41.0
+lime>=0.2.0
+gradio>=3.35.0
+beautifulsoup4>=4.11.0
+langdetect>=1.0.9
+matplotlib>=3.7.0
+seaborn>=0.12.0
